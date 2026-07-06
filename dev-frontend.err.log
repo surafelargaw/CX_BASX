@@ -1,0 +1,26 @@
+X [ERROR] Cannot read directory "../../../..": Access is denied.
+
+X [ERROR] Could not resolve "C:\\Users\\Surafel\\OneDrive - Microsoft\\CX_BASX\\commissioning-analytics-app\\frontend\\vite.config.ts"
+
+[31mfailed to load config from C:\Users\Surafel\OneDrive - Microsoft\CX_BASX\commissioning-analytics-app\frontend\vite.config.ts[39m
+[31merror when starting dev server:
+Error: Build failed with 2 errors:
+error: Cannot read directory "../../../..": Access is denied.
+error: Could not resolve "C:\\Users\\Surafel\\OneDrive - Microsoft\\CX_BASX\\commissioning-analytics-app\\frontend\\vite.config.ts"
+    at failureErrorWithLog (C:\Users\Surafel\OneDrive - Microsoft\CX_BASX\commissioning-analytics-app\node_modules\vite\node_modules\esbuild\lib\main.js:1467:15)
+    at C:\Users\Surafel\OneDrive - Microsoft\CX_BASX\commissioning-analytics-app\node_modules\vite\node_modules\esbuild\lib\main.js:926:25
+    at runOnEndCallbacks (C:\Users\Surafel\OneDrive - Microsoft\CX_BASX\commissioning-analytics-app\node_modules\vite\node_modules\esbuild\lib\main.js:1307:45)
+    at buildResponseToResult (C:\Users\Surafel\OneDrive - Microsoft\CX_BASX\commissioning-analytics-app\node_modules\vite\node_modules\esbuild\lib\main.js:924:7)
+    at C:\Users\Surafel\OneDrive - Microsoft\CX_BASX\commissioning-analytics-app\node_modules\vite\node_modules\esbuild\lib\main.js:951:16
+    at responseCallbacks.<computed> (C:\Users\Surafel\OneDrive - Microsoft\CX_BASX\commissioning-analytics-app\node_modules\vite\node_modules\esbuild\lib\main.js:603:9)
+    at handleIncomingPacket (C:\Users\Surafel\OneDrive - Microsoft\CX_BASX\commissioning-analytics-app\node_modules\vite\node_modules\esbuild\lib\main.js:658:12)
+    at Socket.readFromStdout (C:\Users\Surafel\OneDrive - Microsoft\CX_BASX\commissioning-analytics-app\node_modules\vite\node_modules\esbuild\lib\main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:563:12)[39m
+npm error Lifecycle script `dev` failed with error:
+npm error code 1
+npm error path C:\Users\Surafel\OneDrive - Microsoft\CX_BASX\commissioning-analytics-app\frontend
+npm error workspace @commissioning-analytics/frontend@0.1.0
+npm error location C:\Users\Surafel\OneDrive - Microsoft\CX_BASX\commissioning-analytics-app\frontend
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c vite --host 127.0.0.1 --port 3000
